@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candi Borobudur</title>
+
+    <!-- Internal Style -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #3e2723;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            padding: 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 20px;
+        }
+        img {
+            max-width: 100%;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+        footer {
+            background-color: #eee;
+            text-align: center;
+            padding: 15px;
+        }
+        .card-media {
+            border: 1px solid #ccc;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1 style="color: #ffeb3b;">Candi Borobudur</h1> <!-- Inline Style -->
+    <p>Destinasi Wisata Sejarah Indonesia</p>
+</header>
+
+<nav id="main-navigation">
+    <ul>
+        <li><a href="#deskripsi">Deskripsi</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#fasilitas">Fasilitas</a></li>
+        <li><a href="#tiket">Tiket</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#lokasi">Lokasi</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<section id="deskripsi">
+    <article>
+        <h2>Deskripsi Candi Borobudur</h2>
+        <p>
+            <strong>Candi Borobudur</strong> adalah candi Buddha terbesar di dunia yang terletak di 
+            <em>Magelang, Jawa Tengah</em>. Candi ini dibangun pada abad ke-8 oleh Dinasti Syailendra
+            dan menjadi <mark>warisan budaya dunia UNESCO</mark>.
+        </p>
+        <p>
+            Candi ini memiliki ribuan relief dan ratusan stupa yang melambangkan perjalanan manusia
+            menuju pencerahan spiritual. Setiap tingkat candi memiliki makna filosofis yang mendalam.
+        </p>
+    </article>
+</section>
+
+<section id="galeri">
+    <h2>Galeri Gambar</h2>
+    <div class="card-media">
+        <img src="borobudur1.jpg" alt="Tampak samping Candi Borobudur" title="Candi Borobudur tampak samping">
+        <img src="borobudur2.jpg" alt="Stupa dan patung Buddha Borobudur" title="Stupa Candi Borobudur">
+    </div>
+</section>
+
+<section id="fasilitas">
+    <h2>Fasilitas Wisata</h2>
+    <ul>
+        <li>Area parkir luas</li>
+        <li>Pemandu wisata</li>
+        <li>Museum Borobudur</li>
+        <li>Toilet dan tempat ibadah</li>
+    </ul>
+
+    <h3>Rencana Perjalanan (Itinerary)</h3>
+    <ol>
+        <li>Masuk area wisata</li>
+        <li>Mengelilingi candi</li>
+        <li>Berfoto dan menikmati panorama</li>
+        <li>Mengunjungi museum</li>
+    </ol>
+</section>
+
+<section id="tiket">
+    <h2>Paket Harga Tiket Masuk</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th rowspan="2">Kategori</th>
+                <th colspan="2">Harga</th>
+            </tr>
+            <tr>
+                <th>Anak-anak</th>
+                <th>Dewasa</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Domestik</td>
+                <td>Rp 25.000</td>
+                <td>Rp 50.000</td>
+            </tr>
+            <tr>
+                <td>Mancanegara</td>
+                <td>Rp 250.000</td>
+                <td>Rp 500.000</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">Harga dapat berubah sewaktu-waktu</td>
+            </tr>
+        </tfoot>
+    </table>
+</section>
+
+<section id="media">
+    <h2>Media Wisata</h2>
+
+    <h3>Video Promosi</h3>
+    <video controls width="100%">
+        <source src="borobudur.mp4" type="video/mp4">
+        Browser Anda tidak mendukung video.
+    </video>
+
+    <h3>Audio Panduan</h3>
+    <audio controls>
+        <source src="borobudur.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung audio.
+    </audio>
+</section>
+
+<section id="lokasi">
+    <h2>Alamat Lokasi</h2>
+    <p>
+        Jl. Badrawati, Borobudur, Magelang, Jawa Tengah
+    </p>
+    <a href="https://maps.google.com/?q=Candi+Borobudur" target="_blank">
+        Lihat di Google Maps
+    </a>
+</section>
+
+<aside>
+    <p><strong>Tips:</strong> Datang pagi hari untuk menghindari keramaian.</p>
+</aside>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Wisata Indonesia</p>
+</footer>
+
+<!--
+REFLEKSI:
+1. <div> digunakan sebagai pembungkus non-semantik, sedangkan <section> digunakan untuk membagi konten utama berdasarkan topik.
+2. Atribut alt pada <img> penting untuk aksesibilitas agar pengguna pembaca layar tetap memahami isi gambar.
+3. Tag <meta name="viewport"> membantu halaman menyesuaikan tampilan pada berbagai ukuran layar sehingga responsif.
+-->
+
+</body>
+</html>
